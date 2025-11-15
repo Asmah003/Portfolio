@@ -129,7 +129,7 @@ button {
 }
 button {
   cursor: pointer;
-  border: transparent;
+  border: transparent
 }
 #section2 {
   background-color: #262b40;
@@ -179,7 +179,7 @@ button {
   font-size: 2rem;
 }
 .card button {
-  margin-top: 20px;
+margin-top: 30px;
 }
 .card button {
   cursor: pointer;
@@ -250,7 +250,7 @@ button {
 
   background: linear-gradient(to top, #f49818 20%, transparent);
 
-  transform: translateY(100%); /* ÉTAT INITIAL */
+  transform: translateY(100%);  /* ÉTAT INITIAL */
   opacity: 0;
   transition: transform 0.1s ease, opacity 0.1s ease;
 }
@@ -260,6 +260,7 @@ button {
   transform: translateY(0);
   opacity: 1;
 }
+
 
 #section5 {
   display: flex;
@@ -517,3 +518,9 @@ footer {
     width: 300px !important;
   }
 }
+@media (max-width: 320px) {
+  .card button {
+  margin-top: 20px;
+}
+}
+
