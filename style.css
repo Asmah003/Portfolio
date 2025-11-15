@@ -129,6 +129,7 @@ button {
 }
 button {
   cursor: pointer;
+  border: transparent;
 }
 #section2 {
   background-color: #262b40;
@@ -146,10 +147,11 @@ button {
   height: 500px;
 }
 .img_myself2 img {
-  width: 100%;
-  height: 100%;
-  border-top-right-radius: 50%; /* Arc en haut à droite */
-  border-bottom-left-radius: 30px; /* Angle en bas à gauche */
+  width: 90%;
+  height: 90%;
+  border-radius: 5px;
+  border-top-right-radius: 45%; /* Arc en haut à droite */
+  border-bottom-left-radius: 0px 2px; /* Angle en bas à gauche */
   border: solid 30px #fff;
 }
 #section3 {
@@ -177,7 +179,7 @@ button {
   font-size: 2rem;
 }
 .card button {
-  margin-top: 30px;
+  margin-top: 20px;
 }
 .card button {
   cursor: pointer;
@@ -221,14 +223,19 @@ button {
   width: 400px !important;
   height: 100%;
 }
+.images_test {
+  position: relative;
+  width: 400px;
+  height: 100%;
+}
+
 .images_test img {
   width: 100%;
   height: 100%;
-  border-radius: 10px; /* coins arrondis */
-  box-shadow: 10px 14px 12px rgba(0, 0, 0, 0.1); /* ombre légère */
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  position: relative;
+  border-radius: 10px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
+
 .hover_test {
   display: flex;
   justify-content: center;
@@ -236,43 +243,24 @@ button {
   text-align: center;
   flex-direction: column;
   position: absolute;
-  background: linear-gradient(to top, #f49818 20%, transparent);
-  height: 100%;
-  width: 100%;
-  opacity: 0;
   top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(to top, #f49818 20%, transparent);
+
+  transform: translateY(100%); /* ÉTAT INITIAL */
+  opacity: 0;
+  transition: transform 0.1s ease, opacity 0.1s ease;
 }
-.hover_test:hover {
+
+/* EFFET AU SURVOL */
+.images_test:hover .hover_test {
+  transform: translateY(0);
   opacity: 1;
 }
-.hover_test p {
-  margin-top: 10rem;
-  color: #fff;
-}
-.hover_test .ico {
-  font-size: 1.5em;
-  background-color: #fff;
-  border-radius: 50%;
-  width: 50px;
-  height: 50px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.hover_test span {
-  position: relative;
-  top: 9rem;
-  color: #fff;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.hover_test:hover {
-  opacity: 1;
-  transform: scale(1);
-  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
-  border-radius: 10px; /* coins arrondis */
-}
+
 #section5 {
   display: flex;
   flex-direction: column;
